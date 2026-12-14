@@ -1,0 +1,31 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="1080dp"
+    android:height="1920dp"
+    android:viewportWidth="1080"
+    android:viewportHeight="1920">
+    <!-- Full screen background -->
+    <path
+        android:fillColor="#4A90E8"
+        android:pathData="M0,0h1080v1920h-1080z" />
+    <!-- Centered logo -->
+    <group
+        android:translateX="412"
+        android:translateY="760">
+        <!-- Heart -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M128,0C57.6,0,0,57.6,0,128c0,42.7,28.6,78.6,64,112c35.4-33.4,64-69.3,64-112C256,57.6,198.4,0,128,0z" />
+        <!-- Sparkle -->
+        <path
+            android:fillColor="#FFD700"
+            android:pathData="M220,-20l-10,20l-20,0l10,20l-20,0l10,20l-20,-10l0,-20l-20,-10l20,0l-10,-20l20,0z" />
+    </group>
+    <!-- App name -->
+    <group
+        android:translateX="240"
+        android:translateY="1100">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M0,0h600v80h-600z" />
+    </group>
+</vector>

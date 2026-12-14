@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Soul Companion</string>
+    <string name="app_name_debug">Soul Companion (Debug)</string>
+
+    <!-- Main Screen -->
+    <string name="hint_message">输入消息…</string>
+    <string name="send">发送</string>
+    <string name="thinking">思考中…</string>
+    <string name="settings">设置</string>
+    <string name="clear_chat">清空对话</string>
+
+    <!-- Settings -->
+    <string name="settings_title">设置</string>
+    <string name="api_endpoint">API 地址</string>
+    <string name="api_key">API Key</string>
+    <string name="role_personality">角色性格</string>
+    <string name="role_language">语言</string>
+    <string name="foreground_service">前台服务</string>
+    <string name="wake_lock">保持唤醒</string>
+    <string name="auto_start">开机自启</string>
+    <string name="data_sync">数据同步</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+
+    <!-- Personality Types -->
+    <string name="personality_friendly">友好</string>
+    <string name="personality_professional">专业</string>
+    <string name="personality_playful">俏皮</string>
+    <string name="personality_calm">冷静</string>
+
+    <!-- Languages -->
+    <string name="language_zh">中文</string>
+    <string name="language_en">English</string>
+
+    <!-- Status -->
+    <string name="connected">已连接</string>
+    <string name="disconnected">未连接</string>
+    <string name="syncing">同步中…</string>
+    <string name="error">错误</string>
+
+    <!-- Accessibility -->
+    <string name="message_from_user">用户消息</string>
+    <string name="message_from_ai">AI 回复</string>
+    <string name="typing_indicator">正在输入…</string>
+</resources>

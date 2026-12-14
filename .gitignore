@@ -1,0 +1,68 @@
+# Gradle
+.gradle/
+build/
+*/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration
+local.properties
+*.iml
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+*.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keystores
+*.keystore
+*.jks
+
+# Logs
+*.log
+
+# Temporary
+*.tmp
+*.temp
+
+# Android
+*.apk
+*.ap_
+*.aab
+output/
+captures/
+
+# Kotlin
+*.klib
+
+# Coverage
+coverage/
+
+# Mac
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+.fuse_hidden*
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build outputs
+bin/

@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="512dp"
+    android:height="512dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <!-- Background circle -->
+    <path
+        android:fillColor="#4A90E8"
+        android:pathData="M256,0C114.6,0,0,114.6,0,256s114.6,256,256,256s256-114.6,256-256S397.4,0,256,0z" />
+    <!-- Heart shape -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M256,160c-25,0-45,20-45,45c0,15,10,28,25,40c15-12,25-25,25-40C301,180,281,160,256,160zM256,160" />
+    <!-- Sparkle accent -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M380,140l-5,10l-10,0l5,10l-10,0l5,10l-10,-5l0,-10l-10,-5l10,0l-5,-10l10,0z" />
+</vector>
